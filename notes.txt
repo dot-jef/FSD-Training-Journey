@@ -1,0 +1,24 @@
+"Notes for each courses" 
+
+Rules:
+1. If history is the diary for the training, this is what I've learned after finishing the courses;
+Because I believe listing down new knowledge helps me stock it in my head better.
+
+Courses:
+"Getting Started with Git 2"
+First Download Git depending on what OS you're using ex. windows, Linux, mac
+git --version or git -v shows the version of your git, obviously
+git init, initializes the git in the project folder to start remembering commits
+git config, to configure mainly the name and email with --global
+main commands to use would be:
+git help <command>, git status (-s or --short), git diff, git log (-<range>, --oneline)
+git add (., <filename>), git commit (-m <message>), git push, git reset (--soft, --mixed (default), --hard)
+git clone <repo-url>,git branch, git checkout (-b <branch-name>), git merge <branch>, git pull
+
+"Setting up a Java Development Environment"
+First install the JDK and an IDE ex. eclipse, IntelliJ, netbeans (I've chosen IntelliJ)
+Set-up environment
+javac compiles the java file to a class that can be execute with java <filename> command
+packaging java project with jar using IntelliJ
+
+"Getting Started with Programming in Java 11"
