@@ -5,5 +5,8 @@ Rules for taking notes:
 Don't immediately list what I've learning after the courses to know what exactly I've remembered, not the fresh knowledge that I've just got.
 
 
-**December 1, 2026**
-Officially starting my learning journey, I mean the training started on Nov25 but I just started actually taking the course this day. 
+**December 1, 2026 - Tuesday**
+	Officially starting my learning journey, I mean the training started on Nov25 but I just started actually taking the course this day. I've finished two courses today and I've learned a about git, Java, JDK and JAR. I've also finished setting up my workspace including the installing of the JDK, and setting up my IDE for Java (IntelliJ). I've added 1 helloworld java file and used, javac to compile into a class that can be run with the Java VM, and tried packaging it with JAR.
+
+**December 2, 2026 - Wednesday**
+	
