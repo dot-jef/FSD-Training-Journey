@@ -1,9 +1,5 @@
 "Notes for each courses" 
 
-Rules:
-1. If history is the diary for the training, this is what I've learned after finishing the courses;
-Because I believe listing down new knowledge helps me stock it in my head better.
-
 Courses:
 "Getting Started with Git 2"
 First Download Git depending on what OS you're using ex. windows, Linux, mac
@@ -22,3 +18,10 @@ javac compiles the java file to a class that can be execute with java <filename>
 packaging java project with jar using IntelliJ
 
 "Getting Started with Programming in Java 11"
+Comments [// - line, /**/ - block, //**/] and Package for organized files
+variables, final cannot be changed, data types: integer (byte, short, int, long (L)), decimal (float (f), double), character (char) - \u and single quote('), Boolean)
+operators, arithmetic, assignments and precedence and also Type conversions of numbers
+conditional and relational operator, if else, block statements, switch states
+loops and arrays, while, do-while, for, for-each
+methods, which is the functions of a class and running the program in command line with an argument
+

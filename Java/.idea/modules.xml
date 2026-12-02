@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/01-HelloJava/01-HelloJava.iml" filepath="$PROJECT_DIR$/01-HelloJava/01-HelloJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02-Organized/02-Organized.iml" filepath="$PROJECT_DIR$/02-Organized/02-Organized.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Java.iml" filepath="$PROJECT_DIR$/.idea/Java.iml" />
     </modules>
   </component>
