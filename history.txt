@@ -5,3 +5,6 @@
 
 **December 2, 2026 - Wednesday**
 	I've attended the Microsoft class meeting today which is my first class attended aside from the orientation and they discussed about the OOP and design patterns. Started the course 3 today and finishing it up tomorrow. I already know most of what I've learned today in javascript language so it is easy to transition to java. Some of what I learned are the final, which is the const in JS, it is static; cannot be redeclared or reinitialize. But almost all fundamentals are pretty much the same, such as the variable, methods, loops, operators and conditionals.
+
+**December 3, 2026 - Thursday**
+	A pretty unproductive day as I only finished the course 3 when it only has 1-1.5 hours left. I haven't tested what I learned yet but it is quite a lot to take in especially from strings, formatting and Date and Time. I know a bit about Scanner and formatting a string but the flags and such is what is kinda hard to memorize in one sitting, with just watching.
