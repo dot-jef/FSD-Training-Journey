@@ -27,3 +27,9 @@ methods, which is the functions of a class and running the program in command li
 Strings, .equals() and .intern, importing Scanner, StringBuilder, (.append, .toString, .insert)
 formatting, String.format, printf, flags(#, 0, -, ',', space, +, '('), argument index (index$, <)
 Date and Time, Instant class, LocalDate, .plusDays, DateTimeFormatter, parseInt/Double, basically parsing string to numbers
+
+"Fundamentals of Object Oriented Programming in Java"
+OOP, Use cases - scenario, class relation (has-a, is-a), software classes (dont understand too much yet), Instance and Static (also not explained, just demo)
+Encapsulation, Abstraction (what the heck, I did not understand a thing)
+Inheritance, extends, superclass name new subclass, super.method uses the superclasses method, abstract class
+Interface, implements, only methods; no state, SOLID principle (no idea)

@@ -8,3 +8,7 @@
 
 **December 3, 2026 - Thursday**
 	A pretty unproductive day as I only finished the course 3 when it only has 1-1.5 hours left. I haven't tested what I learned yet but it is quite a lot to take in especially from strings, formatting and Date and Time. I know a bit about Scanner and formatting a string but the flags and such is what is kinda hard to memorize in one sitting, with just watching.
+
+**December 4, 2026 - Friday**
+	Before, I believe that I understand the concept of OOP, the abstraction, encapsulation, inheritance and polymorphism. Now, I don't know anymore, I don't even understand what I watched. Maaan, I really need to do the practical tests, not just watching the theory and how it is created. Maybe tomorrow, I'll try to apply all that I've learned yesterday until tomorrow, but of course with the help of AI. Just assistance... I've finished the course 4 but I feel like a lot is not consumed.
+TODO: create the calculator in course 3 and the shopping in course 4. Also make AI explain the SOLID and OOP in Java in simpler terms
