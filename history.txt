@@ -12,3 +12,6 @@
 **December 4, 2026 - Friday**
 	Before, I believe that I understand the concept of OOP, the abstraction, encapsulation, inheritance and polymorphism. Now, I don't know anymore, I don't even understand what I watched. Maaan, I really need to do the practical tests, not just watching the theory and how it is created. Maybe tomorrow, I'll try to apply all that I've learned yesterday until tomorrow, but of course with the help of AI. Just assistance... I've finished the course 4 but I feel like a lot is not consumed.
 TODO: create the calculator in course 3 and the shopping in course 4. Also make AI explain the SOLID and OOP in Java in simpler terms
+
+**December 5, 2026 - Saturday**
+	Today is another unproductive day, I only did an hour of learning, but hey, its Saturday, it's supposed to be a rest day. I've started course 5 and boy it is so easy compared to the previous one, I feel like it is on the wrong order. Anyway, it means I can breeze through this course easily, but I'm still in the starting modules so my opinion can be changed tomorrow, or the other day, depending on when I watch it, probably tomorrow. Well overall, this is a great session as I've learned about constructors neatly.
