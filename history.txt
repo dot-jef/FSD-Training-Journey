@@ -15,3 +15,6 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 
 **December 5, 2026 - Saturday**
 	Today is another unproductive day, I only did an hour of learning, but hey, its Saturday, it's supposed to be a rest day. I've started course 5 and boy it is so easy compared to the previous one, I feel like it is on the wrong order. Anyway, it means I can breeze through this course easily, but I'm still in the starting modules so my opinion can be changed tomorrow, or the other day, depending on when I watch it, probably tomorrow. Well overall, this is a great session as I've learned about constructors neatly.
+
+**December 6, 2026 - Sunday**
+	It's rest day, goodbye.
