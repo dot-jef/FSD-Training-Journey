@@ -24,3 +24,6 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 
 **December 8, 2026 - Tuesday**
 	I continue the training but not the course, I did some leetcode and codingbat. Hoping to learn some problem solving. That's it for now
+
+**December 9, 2026 - Wednesday**
+	Continued the codingbat, finished the warmup-1 and tried the array-3. And it is hard indeed. I am mostly hard by my English comprehension and not understanding the instructions clearly. Anyway, it's fun, solving problems. No work in progress in the pluralsight courses though
