@@ -27,3 +27,6 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 
 **December 9, 2026 - Wednesday**
 	Continued the codingbat, finished the warmup-1 and tried the array-3. And it is hard indeed. I am mostly hard by my English comprehension and not understanding the instructions clearly. Anyway, it's fun, solving problems. No work in progress in the pluralsight courses though
+
+**December 10, 2026 - Thursday**
+	Finished the warmup-2 in codingbat. No progress in pluralsight today. But I did learn about how to use hashmap.
