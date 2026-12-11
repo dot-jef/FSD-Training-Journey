@@ -30,3 +30,6 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 
 **December 10, 2026 - Thursday**
 	Finished the warmup-2 in codingbat. No progress in pluralsight today. But I did learn about how to use hashmap.
+
+**December 11. 2026 - Friday**
+	Finished the String-1 in codingbat. No progress in pluralsight again, I'll do it tomorrow I guess, I should keep up with the lessons there according to the schedule. I just like the problem solving. Maybe doing the lessons in pluralsight might give me more techniques to use in my arsenal for these challenges, and I'll also try the practice in codility tomorrow. That's it, see you tomorrow.
