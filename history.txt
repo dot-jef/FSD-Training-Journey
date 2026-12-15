@@ -44,4 +44,7 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 **December 14, 2026 - Monday**
 	first time doing hard challenge on leetcode and finished the array-1 on codingbat. also taking notes to use Math.max and Math.min for getting the largest and smallest item. Also learned about grid, which is basically just nested array; an arrays inside an array. Finally continuing the pluralsight lessons. I only did a bit today but I'll continue tomorrow. Slow and Steady wins the race.
 
+**December 15, 2026 - Tuesday**
+	I did not finished the leetcode medium challenge, it is similar to the yesterday one, using grid. But for today, I focused on catching to the schedule in the pluralsight and learning something I should before taking the codility exam on Friday. Continued the course 5.
+
 

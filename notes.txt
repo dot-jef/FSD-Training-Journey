@@ -38,7 +38,8 @@ Interface, implements, only methods; no state, SOLID principle (no idea)
 Classes, state/field, methods, constructor, creating an array of class, Encapsulation and Access Modifiers (private/public), this and null, field accessor (get) and mutator (set)
 Initial State, Constructor (more specific, default, n params, chaining), initialization blocks, class construction order
 Static members (field and methods), import static, initialization static
-
+Passing Objects in methods, method overloading (unique parameters), array ellipse in parameters
+Inheritance, extends, references (parent name = new subclass), override method, object class, instanceof, object methods
 
 
 
