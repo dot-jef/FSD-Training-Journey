@@ -47,4 +47,5 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 **December 15, 2026 - Tuesday**
 	I did not finished the leetcode medium challenge, it is similar to the yesterday one, using grid. But for today, I focused on catching to the schedule in the pluralsight and learning something I should before taking the codility exam on Friday. Continued the course 5.
 
-
+**December 16, 2026 - Wednesday**
+	I only did a few work today, I'll finish it tomorrow.
