@@ -40,7 +40,8 @@ Initial State, Constructor (more specific, default, n params, chaining), initial
 Static members (field and methods), import static, initialization static
 Passing Objects in methods, method overloading (unique parameters), array ellipse in parameters
 Inheritance, extends, references (parent name = new subclass), override method, object class, instanceof, object methods
-
+super, final, abstract, constructors are not inherited
+enums, uppercase values, compareTo, valueOf, toUpperCase
 
 
 
