@@ -49,3 +49,18 @@ TODO: create the calculator in course 3 and the shopping in course 4. Also make 
 
 **December 16, 2026 - Wednesday**
 	I only did a few work today, I'll finish it tomorrow.
+
+**December 17-18, 2026**
+	I grinded some codingbat and codility problems for the assessment. You can say it is my pre-assessment. Though I still need AI to help me understand the problem and how to implement it after I've done my best myself.
+
+**December 19, 2026 - Saturday**
+	I've taken my assessment today and got a 62% overall. I've taken 3 tasks; small_before_large, find_interval_in_array and check_rectangle, and got 100%, 40%, 50% score respectively. my mcq got both 60%. I've also discussed with the AI after the assessment what I've done wrong and I really did forgot some edge cases or did not think about it. Which is a shame since I was actually confident in my answers when I submitted it. Man, getting 62% overall, I'm not confident if I can continue with the training after that score.
+
+**December 20, 2026 - Sunday**
+	I've some personal matters to attend to, so no work done here.
+
+**December 21-22, 2026**
+	I've rested for the whole 2 days after the exam and the matters I've attended to. Still waiting for the result if I passed for the next phase. I'll catch up to the lessons for now tomorrow while waiting for the result.
+
+**December 23, 2026 - Wednesday**
+	I forgot to continue this history from the previous days. So I've just listed it down now. 
